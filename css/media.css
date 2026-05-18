@@ -1,0 +1,232 @@
+@media (max-width: 768px) {
+  .home-content {
+    flex-direction: column-reverse; /* الصورة فوق أو تحت حسب اختيارك */
+    text-align: center;
+  }
+
+  .home-section {
+    text-align: center;
+  }
+  .Get {
+    position: relative;
+    padding: 40px 20px;   /* مسافات داخلية عادية */
+  }
+
+  .Get .two {
+    padding-top: 0;       /* نشيل 10rem */
+    margin-bottom: 20px;  /* مسافة صغيرة قبل الفورم */
+    text-align: center;   /* يخلي الكلام مظبوط في النص */
+  }
+
+  .form {
+    position: relative;
+    z-index: 1;           /* يخليها فوق الـ layer */
+  }
+
+  .Buttons {
+    justify-content: center;
+  }
+   .chefs-card{
+    flex-direction: column;
+  }
+  .chefs-card .card{
+    width: 100%;
+  }
+
+.gallery-imgs {
+ 
+   flex-direction: column;
+  flex-wrap: wrap;
+   gap: 15px; /* مسافة بين الصور */
+    height: auto; /* خليها تتمدد حسب الصور */
+}
+.gallery-imgs picture {
+  width: 100%;
+  
+  }
+    .gallery-imgs picture img {
+    width: 100%;
+   
+  }
+  .contact .contact-means>div{
+    width: 100%;
+    background-color: #eee;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+}
+
+  .form .inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  
+    
+}
+.form .inputs input{
+  width: 100%;
+}
+.footer-content{
+  flex-direction: column;
+ 
+}
+.favicon{
+  width: 100%;
+}
+.subscribe{
+  width: 100%;
+}
+.get_in_toutch{
+  width: 100%;
+}
+
+
+
+
+  .testmonial img {
+    width: 120px;         /* حجم أصغر للصورة */
+    height: 120px;
+    object-fit: cover;    /* يخلي الصورة مظبوطة */
+    margin-bottom: 15px;
+  }
+
+
+
+ 
+
+  .carousel-indicators {
+    margin-top: 20px;     /* مسافة بين الكلام والزراير */
+    justify-content: center;
+  }
+  .carousel-indicators {
+    margin-top: 20px;     /* مسافة بين الكلام والزراير */
+    justify-content: center;
+  }
+
+  .carousel-indicators button {
+    width: 8px !important;
+    height: 8px !important;
+  }
+  .carousel-indicators {
+    position: absolute !important; /* يخليهم فوق الصورة */
+    bottom: 1px;                  /* مسافة من تحت */
+    left: 50%;
+    transform: translateX(-50%);   /* يخليهم في النص */
+    margin: 0;
+    padding: 0;
+  }
+
+  .carousel-indicators button {
+    width: 8px !important;
+    height: 8px !important;
+    border-radius: 50%;
+  }
+
+  .testmonial {
+    padding-bottom: 80px; /* مسافة احتياطية عشان ميبقاش لازق في الصورة */
+  }
+.works-data {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .our-work .icon {
+    margin-top: 2rem; /* يقلل المسافة */
+  }
+  .our-work{
+    height: 120vh;
+  }
+  .Get .two{
+    padding-top: 10rem;
+  }
+  .footer-final {
+  width: 100%;
+  text-align: center;
+  padding: 15px 0;
+  background-color: #000;   /* أو أي لون فوتر */
+  color: #fff;
+  margin-top: auto;         /* يخلي الفوتر يزق نفسه لتحت */
+}
+.footer-final {
+         /* يزق نفسه للآخر */
+  width: 100%;
+  text-align: center;
+  padding: 15px 0;
+  background: #000;          /* لون الفوتر */
+  color: #fff;               /* لون الكتابة */
+  font-size: 0.9rem;
+}
+@media (max-width: 768px) {
+
+  /* نخلي آخر سكشن واخد padding تحت */
+  .Get, 
+  .testmonial, 
+  .our-work {
+    position: relative;   /* عشان الـ layer ميتعداش */
+    padding-bottom: 60px; /* يدي مساحة قبل الفوتر */
+  }
+
+  .Get .layer,
+  .testmonial .layer,
+  .our-work .layer {
+    height: 100%;  /* تبقى قد السيكشن */
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+  }
+
+  /* الفوتر */
+  .footer-final {
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    background: #000;
+    color: #fff;
+    font-size: 0.9rem;
+    margin-top: 0;         /* يشيل 30rem */
+    position: relative;    /* يخلي مكانه طبيعي */
+  }
+
+}
+
+
+
+
+}
+@media (max-width: 768px) {
+  .Get {
+    flex-direction: column; /* يخليهم فوق بعض */
+    align-items: center;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .Get .two {
+    margin-top: 20px;   /* مسافة بين الكلام والفورم */
+  }
+
+  .Get .form {
+    width: 100%;           /* الفورم يملى العرض كله */
+  }
+}
+
+
+ 
+  
+
+
+/* 💻 تابلت */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .home-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home-section {
+    text-align: center;
+  }
+
+  .Buttons {
+    justify-content: center;
+  }
+}

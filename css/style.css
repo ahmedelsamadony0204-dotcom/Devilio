@@ -1,0 +1,493 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.navbar{
+    background-color: black !important;
+}
+.home-section{
+    background-image:url(../images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+.home-section h2{
+    position: relative;
+}
+.home-section h2::after{
+    content: "|";
+    position: absolute;
+    top: 100%;
+    left:0;
+    right: 0;
+    bottom: 0;
+    text-align: center;
+    animation: work 5s infinite;
+    color: #fff;
+
+
+}
+
+
+@keyframes work{
+    0%{
+        content: "|";
+    }
+    3%{
+        content: "D|";
+    }
+    6%{
+        content: "De|";
+    }
+    9%{
+        content: "Dev";
+    }
+    12%{
+        content: "|Devo";
+    }
+    15%{
+        content: "|Devol";
+    }
+    18%{
+        content: "|Devolo";
+    }
+    21%{
+        content: "|Devolop";
+    }
+    
+    24%{
+        content: "|Devolope";
+    }
+    27%{
+        content: "|Devoloper";
+    }
+    30%{
+        content: "|Devolope";
+    }
+    
+    33%{
+        content: "|Devolop";
+    }
+    36%{
+        content: "|Devolo";
+    }
+    39%{
+        content: "|Devol";
+    }
+    42%{
+        content: "|Devo";
+    }
+    45%{
+        content: "|Dev";
+    }
+    48%{
+        content: "|De";
+    }
+    51%{
+        content: "|D";
+    }
+    54%{
+        content: "|p";
+    }
+    57%{
+        content: "|ph";
+    }
+    60%{
+        content: "|pho";
+    }
+    63%{
+        content: "|phot";
+    }
+    66%{
+        content: "|photo";
+    }
+    69%{
+        content: "|photog";
+    }
+    72%{
+        content: "|photogr";
+    }
+    75%{
+        content: "|photogra";
+    }
+    78%{
+        content: "|photograp";
+    }
+    81%{
+        content: "|photograph";
+    }
+    84%{
+        content: "|photographe";
+    }
+    87%{
+        content: "|photographer";
+    }
+    
+}
+
+.progress {
+  padding: 0;
+  border-radius: 0;
+  overflow: hidden; /* عشان البار يملى من غير فراغ */
+}
+
+.progress-bar {
+  margin-left: 0 !important;  /* يتأكد إن البار ملزوق في الشمال */
+  border-radius: 0;           /* يشيل أي تقويس في الأول */
+}
+.About-me p.h2{
+    position: relative;
+}
+.About-me p.h2:after{
+    content: " ";
+    width: 20%;
+    top:100%;
+    left:0;
+    background-color:#0dcaf0;;
+    height: 0.5rem;
+    position: absolute;
+}
+.services .title::after{
+    content: " ";
+    width: 20%;
+    top:100%;
+    left:40%;
+    background-color:#0dcaf0;;
+    height: 0.5rem;
+    position: absolute;
+    text-align: center;
+}
+.services .title{
+    position: relative;
+}
+
+
+.card .icon {
+          width: 80px;
+          height: 80px;
+          border-radius: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+           border: 6px solid #0d7ef0;
+           text-align: center;
+           margin: auto;
+         
+}
+.card:hover .icon{
+    background-color:#0d7ef0;
+    border:#dedbd2;
+     transform: scale(1.08);
+}
+.card .icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 6px solid #0d7ef0; /* أزرق */
+  text-align: center;
+  margin: auto;
+  transition: all 0.3s ease; /* عشان الحركة تبقى نعمة */
+}
+
+.card:hover .icon {
+  background-color: #0d7ef0; /* الخلفية أزرق */
+  border: 6px solid #aaaaaaa2;    /* البوردر رصاصي */
+  transform: scale(1.08);
+}
+.our-work{
+    background-image: url(../images/counters-bg.jpg);
+    background-size: cover;
+   min-height: 40vh;
+    position: relative;
+      height: auto;
+
+}
+.layer{
+      background-color: rgba(13, 32, 240, 0.274); /* شفاف أكتر */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+   
+  
+
+}
+.our-work .icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 6px solid #fff; /* أزرق */
+  text-align: center;
+  margin: auto;
+  transition: all 0.3s ease; /* عشان الحركة تبقى نعمة */
+  margin-top: 8rem;
+}
+.our-work .icon i{
+color: #fff;
+}
+.portfolio .title::after{
+    content: " ";
+    width: 10%;
+    top:110%;
+    left:45%;
+    background-color:#0dcaf0;;
+    height: 0.5rem;
+    position: absolute;
+    text-align: center;
+}
+.portfolio .title{
+    position: relative;
+}
+.portfolio .icon-1 {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 6px solid #1f0bbcb1; /* أزرق */
+  text-align: center;
+  margin: auto;
+  margin-right: 1rem;
+  margin-bottom: 0.5rem;
+}
+ .portfolio.card {
+  overflow: hidden; /* عشان الصورة متطلعش برا الكارد */
+  position: relative;
+}
+
+.portfolio .card img {
+  transition: transform 1s ease; /* خليها transform بدل scale */
+   display: block;          /* يشيل أي مسافات تحت الصورة */
+  transition: transform 1s ease;
+}
+
+ .portfolio .card:hover img {
+  transform: scale(1.2); /* هنا التصحيح */
+}
+.imgo{
+    overflow: hidden;
+}
+.the-background{
+    background-image: url(../images/overlay-bg.jpg);
+    background-size: cover;
+   min-height: 40vh;
+    position: relative;
+      height: auto;
+
+}
+ .testmonial.layer{
+      background-color: rgba(13, 32, 240, 0.274); /* شفاف أكتر */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+   
+  
+
+}
+.carousel-indicators {
+  position: static !important; /* ينزلوا تحت */
+  margin-top: 1rem;           /* مسافة بين الكلام والزراير */
+  justify-content: center;    /* يخليهم في النص */
+  mar-bottom: 1rem;
+}
+.testmonial{
+    min-height: 80h !important ;
+}
+.carousel-indicators button{
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50%;
+}
+.Blog .title::after{
+    content: " ";
+    width: 10%;
+    top:110%;
+    left:45%;
+    background-color:#0dcaf0;;
+    height: 0.5rem;
+    position: absolute;
+    text-align: center;
+}
+.Blog .title{
+    position: relative;
+}
+.our-work {
+  background-image: url(../images/counters-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+}
+
+.our-work .layer {
+  background-color: rgba(13, 32, 240, 0.6); /* طبقة زرقاء شفافة */
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.our-work h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.our-work .title {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 2.5rem;
+}
+
+.our-work .icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 4px solid #fff;
+  margin: auto;
+  transition: all 0.3s ease;
+}
+
+.our-work .icon i {
+  color: #fff;
+}
+
+.our-work .icon:hover {
+  background-color: #0d7ef0;
+  border-color: #ddd;
+  transform: scale(1.1);
+}
+.Blog .card-footer img{
+ width: 20%;
+ border-radius: 50%;
+}
+.Get{
+    background-image: url(../images/overlay-bg.jpg);
+    background-size: cover;
+
+}
+.Blog span{
+    border: 2px solid #0d7ef0;
+    width: 20%;
+    margin-left: 40%;
+    margin-bottom: 10px;
+    background-color: #0d7ef0;
+    color: #fff;
+}
+.Blog .span-2{
+   border: 2px solid #0d7ef0;
+    width: 30%;
+    margin-left: 35%;
+    margin-bottom: 10px;
+    background-color: #0d7ef0;
+    color: #fff;  
+}
+.Get{
+
+    background-image: url(../images/overlay-bg.jpg);
+    background-size: cover;
+ 
+    position: relative;
+}
+
+.Get .layer {
+  background-color: rgba(13, 202, 240, 0.3); /* لبني شفاف */
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+.layer {
+  background-color: #0d7ef034; 
+}
+.Get .send::after{
+    content: " ";
+    width: 10%;
+    top:110%;
+    left:2%;
+    background-color:#0dcaf0;;
+    height: 0.5rem;
+    position: absolute;
+    text-align: center;
+}
+.Get .send{
+    position: relative;
+}
+.Get button
+ {
+display: block;
+  margin: 20px auto; 
+  padding: 10px;
+  border-radius: 30%;
+  background-color: #0d7ef0;
+  color: #fff;
+  border: 2px solid #fff;
+}
+.Get .icon {
+          width: 80px;
+          height: 80px;
+          border-radius: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+           border: 6px solid #0d7ef0;
+           text-align: center;
+           margin: auto;
+         
+}
+.icon:hover {
+    background-color:#0d7ef0;
+    border:#dedbd2;
+     transform: scale(1.08);
+}
+.footer-final{
+    background-color: #0d7ef0;
+}
+/* تعديل خاص بالـ Get section */
+.Get .layer {
+  background-color: rgba(13, 32, 240, 0.274);
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: 100%;
+  height: 100%;   /* يخليها قد السيكشن مش الصفحة كلها */
+  z-index: 0;
+}
+
+.Get .container {
+  position: relative;
+  z-index: 1;   /* يخلي الكونتنت فوق الـ layer */
+}
+
+/* نفس الكلام للـ testmonial */
+.testmonial .layer {
+  background-color: rgba(13, 32, 240, 0.274);
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.testmonial .testmonial-content {
+  position: relative;
+  z-index: 1;
+}
